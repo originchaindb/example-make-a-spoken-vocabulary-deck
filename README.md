@@ -4,7 +4,7 @@
 
 **Which words are due for practice?** A learner needs to hear difficult words more often. The app keeps a practice box for new words and a later box for familiar ones.
 
-Imagine drawing a card, reading its word aloud, pausing, then revealing the meaning. An optional Eleven Labs voice can make a repeatable listening exercise.
+Imagine drawing a card, reading its word aloud, pausing, then revealing the meaning. An optional ElevenLabs voice can make a repeatable listening exercise.
 
 ## Get the project
 
