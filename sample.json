@@ -1,0 +1,20 @@
+[
+  {
+    "id": "A",
+    "word": "shore",
+    "meaning": "beach",
+    "box_no": 1
+  },
+  {
+    "id": "B",
+    "word": "swift",
+    "meaning": "fast",
+    "box_no": 3
+  },
+  {
+    "id": "C",
+    "word": "tiny",
+    "meaning": "small",
+    "box_no": 1
+  }
+]

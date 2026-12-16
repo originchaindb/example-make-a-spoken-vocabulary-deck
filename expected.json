@@ -1,0 +1,26 @@
+[
+  [
+    {
+      "word": "shore",
+      "box_no": 1
+    },
+    {
+      "word": "tiny",
+      "box_no": 1
+    },
+    {
+      "word": "swift",
+      "box_no": 3
+    }
+  ],
+  [
+    {
+      "word": "shore",
+      "meaning": "beach"
+    },
+    {
+      "word": "tiny",
+      "meaning": "small"
+    }
+  ]
+]
