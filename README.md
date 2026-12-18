@@ -1,6 +1,6 @@
 # Make a spoken vocabulary deck
 
-**Language learning** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3803) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#make-a-spoken-vocabulary-deck)
+**Language learning** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3803)
 
 **Which words are due for practice?** A learner needs to hear difficult words more often. The app keeps a practice box for new words and a later box for familiar ones.
 
